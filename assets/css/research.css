@@ -14,10 +14,13 @@
     max-width: 100%;
     box-sizing: border-box;
 }
-#help-content img{
-    max-width: 100% !important;
+.about-layout #help-content img{
+    max-width: min(100%, 42rem) !important;
+    max-height: 32rem;
     height: auto !important;
     width: auto;
+    margin-left: auto;
+    margin-right: auto;
 }
 #help-content pre{
     max-width: 100%;
@@ -30,14 +33,18 @@
 }
 #sidebar1{
     transition: width 0.25s cubic-bezier(0.2, 0.9, 0.4, 1.1), padding 0.2s ease, border 0.2s ease;
-    overflow-x: hidden;
-    overflow-y: auto;
+    overflow: visible;
 }
 #sidebar1.collapsed{
     min-width: 0 !important;
     padding: 0 !important;
     margin: 0 !important;
-    overflow: hidden !important;
+    overflow: visible !important;
+}
+#sidebar1.collapsed > *:not(.sidebar-handle){
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
 }
 #sidebar1::-webkit-scrollbar{
     width: 4px;
