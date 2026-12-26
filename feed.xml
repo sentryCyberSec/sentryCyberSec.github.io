@@ -8,8 +8,8 @@
     <language>zh-CN</language>
     <atom:link href="https://bin4xin.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <!-- channel 级时间用构建时刻：RSS 2.0 要求 RFC-822，原来的 %Y/%m/%-d 会被严格解析器丢弃 -->
-    <pubDate>Sat, 26 Dec 2026 04:20:59 +0800</pubDate>
-    <lastBuildDate>Sat, 26 Dec 2026 04:20:59 +0800</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 03:14:32 +0800</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:14:32 +0800</lastBuildDate>
     <generator>Jekyll Ver 3.9.5.</generator>
     
       
